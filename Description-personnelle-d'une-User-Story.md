@@ -1,6 +1,6 @@
 # Créer une nouvelle colocation
 
-### _En tant qu'utilisateur je veux pouvoir crée une collocation et pouvoir y inviter mes colocataires pour diviser des taches et gérer les dépenses partagées._
+> ### _En tant qu'utilisateur je veux pouvoir crée une collocation et pouvoir y inviter mes colocataires pour diviser des taches et gérer les dépenses partagées._
 
 --- 
 
