@@ -48,12 +48,12 @@ Cette fonctionnalité permet à un utilisateur de devenir l'initiateur d'un nouv
 
 ## 5. Informations Techniques & Découpe
 
-### 🛠️ Détails Techniques
+### Détails Techniques
 * **Frontend :** Composant Formulaire Next.js utilisant `useState` pour la gestion des données et `fetch` pour l'appel API.
 * **Backend :** Route Express sécurisée par un middleware de vérification JWT.
 * **Base de données :** Insertion dans la table `Colocations` et création d'un lien dans la table pivot `User_Colocation` avec le rôle `ADMIN`.
 
-### 📝 Découpe en Tâches Techniques
+### Découpe en Tâches Techniques
 - [ ] **DB :** Création des migrations PostgreSQL pour les tables `Colocations` et `Members`.
 - [ ] **Backend :** Création du service `ColocationService.create()` avec logique métier.
 - [ ] **Backend :** Création du contrôleur et de la route de création.
