@@ -38,7 +38,7 @@ Cette fonctionnalité permet à un utilisateur authentifié de devenir le fondat
 
 **État 1: Formulaire de création**
   
-<img width="1854" height="1048" alt="Capture d’écran du 2026-05-31 19-00-38" src="https://github.com/user-attachments/assets/b572bf0a-9665-457d-b28e-57b607e29fd5" />  
+<img width="1298" height="734" alt="Capture d’écran du 2026-05-31 19-00-38" src="https://github.com/user-attachments/assets/b572bf0a-9665-457d-b28e-57b607e29fd5" />  
   
 **État 2: Succès avec code d'invitation**
   
