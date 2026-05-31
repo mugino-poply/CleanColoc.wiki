@@ -37,13 +37,13 @@ Cette fonctionnalité permet à un utilisateur authentifié de devenir le fondat
 **Page `/colocation/create` - deux états :**
 
 **État 1: Formulaire de création**
-
-INSERER IMAGE FORM CREATION ETAT 1
-
+  
+<img width="1854" height="1048" alt="Capture d’écran du 2026-05-31 19-00-38" src="https://github.com/user-attachments/assets/b572bf0a-9665-457d-b28e-57b607e29fd5" />  
+  
 **État 2: Succès avec code d'invitation**
-
-INSERER IMAGE FORM CREATION ETAT 2
-
+  
+<img width="1854" height="1048" alt="Capture d’écran du 2026-05-31 19-01-12" src="https://github.com/user-attachments/assets/026829ad-f899-4f52-bc0c-4a369c6dc69d" />  
+  
 **Design system appliqué :** fond `#3d6124` + radial gradient vert, cards en `rgba(255,255,255,.1)` + `backdrop-blur` + `border-radius 24px`, inputs en `rgba(255,255,255,.12)`, animations `fadeUp` étagées, Bebas Neue pour tous les titres et le code d'invitation, DM Sans pour le corps.
 
 ---
