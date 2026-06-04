@@ -39,7 +39,8 @@ Cette fonctionnalité permet à un membre d'une colocation de saisir une dépens
 
 **Modale `ExpenseModal` - formulaire de création :**
 
-INSERER FORMULAIRE CREATION DEPENSE
+<img width="927" height="524" alt="Modal-creation-depense" src="https://github.com/user-attachments/assets/b972bbcc-c788-402a-815b-00bc829a4575" />
+
 
 **Design system appliqué :** modale en `rgba(255,255,255,.1)` + `backdrop-blur` + `border-radius 24px`, inputs en `rgba(255,255,255,.12)`, checkboxes shadcn/ui restylées, titre Bebas Neue, corps DM Sans, boutons pill (Annuler outline blanc, Créer solide blanc avec texte `#3d6124`), animation `fadeUp` à l'ouverture.
 
