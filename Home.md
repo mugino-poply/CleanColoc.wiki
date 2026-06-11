@@ -10,13 +10,10 @@
 
 ### Comptes de démo
  
-Trois comptes sont prévus, tous membres d'une même colocation de démo (un admin + un membre), pour que pouvoir tester les fonctionnalités collaboratives sans setup.
+Deux comptes sont prévus, membres d'une même colocation de démo (un admin + un membre), pour que pouvoir tester les fonctionnalités collaboratives sans setup.
  
-```
-Compte admin application : 
-Compte admin colocation  : 
-Compte membre simple  : 
-```
+Compte admin  : test@test.com <details><summary>Mot de passe</summary>test1234</details>   
+Compte membre : 
  
 ### Tester en 5 minutes
  
