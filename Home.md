@@ -85,5 +85,5 @@ Backend dev sur `http://localhost:3000`, frontend dev sur `http://localhost:3002
  
 - Repo GitHub : `https://github.com/mugino-poply/CleanColoc`
 - Production : `https://cleancoloc.ddns.net`
-- Documentation API Swagger : `https://cleancoloc.ddns.net/api-docs`
+- Documentation API Swagger : `https://cleancoloc.ddns.net/api/api-docs`
 - Signaler un bug : `https://github.com/mugino-poply/CleanColoc/issues`
