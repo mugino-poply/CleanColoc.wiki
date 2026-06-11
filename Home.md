@@ -34,12 +34,12 @@ Le wiki est organisé en 7 pages thématiques. Pour comprendre le projet en prof
 | Page | Quoi |
 |---|---|
 | [Modèle de données](https://github.com/mugino-poply/CleanColoc/wiki/3.-Mod%C3%A8le-de-donn%C3%A9es) | Les 7 entités, leurs relations, les conventions transversales (UUID, soft delete, cents, snapshots) |
-| Architecture technique | Stack, monorepo, cycle de vie d'une requête, design patterns (Singleton, Service Layer), middlewares, frontend |
-| Fonctionnalités livrées | Tous les modules : auth, colocations, tâches, rotation, dépenses, admin, PWA |
-| Déploiement et CI/CD | VPS, Nginx, Docker, PM2, pipelines GitHub Actions, secrets, dettes d'infra |
-| Tests et qualité | Config Jest, structure des suites, couverture par fichier, approches méthodologiques |
-| Installation et exécution | Comment cloner et lancer le projet en local (prérequis, env, migrations, dev) |
-| Rapport d'avancement | Phases du projet, décisions structurantes, problèmes résolus, dettes assumées |
+| [Architecture technique](https://github.com/mugino-poply/CleanColoc/wiki/2.-Architecture-technique) | Stack, monorepo, cycle de vie d'une requête, design patterns (Singleton, Service Layer), middlewares, frontend |
+| [Fonctionnalités livrées](https://github.com/mugino-poply/CleanColoc/wiki/4.-Fonctionnalit%C3%A9s) | Tous les modules : auth, colocations, tâches, rotation, dépenses, admin, PWA |
+| [Déploiement et CI/CD](https://github.com/mugino-poply/CleanColoc/wiki/5.-D%C3%A9ploiement) | VPS, Nginx, Docker, PM2, pipelines GitHub Actions, secrets, dettes d'infra |
+| [Tests et qualité](https://github.com/mugino-poply/CleanColoc/wiki/6.-Tests-et-qualit%C3%A9s) | Config Jest, structure des suites, couverture par fichier, approches méthodologiques |
+| [Installation et exécution](https://github.com/mugino-poply/CleanColoc/wiki/1.-Installation-et-ex%C3%A9cution-locale) | Comment cloner et lancer le projet en local (prérequis, env, migrations, dev) |
+| [Rapport d'avancement](https://github.com/mugino-poply/CleanColoc/wiki/7.-Rapport-d'avancement) | Phases du projet, décisions structurantes, problèmes résolus, dettes assumées |
  
 ---
  
