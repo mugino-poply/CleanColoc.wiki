@@ -33,7 +33,7 @@ Le wiki est organisé en 7 pages thématiques. Pour comprendre le projet en prof
  
 | Page | Quoi |
 |---|---|
-| Modèle de données | Les 7 entités, leurs relations, les conventions transversales (UUID, soft delete, cents, snapshots) |
+| [Modèle de données](https://github.com/mugino-poply/CleanColoc/wiki/3.-Mod%C3%A8le-de-donn%C3%A9es) | Les 7 entités, leurs relations, les conventions transversales (UUID, soft delete, cents, snapshots) |
 | Architecture technique | Stack, monorepo, cycle de vie d'une requête, design patterns (Singleton, Service Layer), middlewares, frontend |
 | Fonctionnalités livrées | Tous les modules : auth, colocations, tâches, rotation, dépenses, admin, PWA |
 | Déploiement et CI/CD | VPS, Nginx, Docker, PM2, pipelines GitHub Actions, secrets, dettes d'infra |
