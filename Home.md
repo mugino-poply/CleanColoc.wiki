@@ -11,9 +11,11 @@
 ### Comptes de démo
  
 Deux comptes sont prévus, membres d'une même colocation de démo (un admin + un membre), pour que pouvoir tester les fonctionnalités collaboratives sans setup.
- 
-Compte admin  : test@test.com <details><summary>Mot de passe</summary>test1234</details>   
-Compte membre : test2@test.com <details><summary>Mot de passe</summary>test1234</details>   
+
+```
+Compte admin  : test@test.com test1234 
+Compte membre : test2@test.com test1234
+```
  
 ### Tester en 5 minutes
  
