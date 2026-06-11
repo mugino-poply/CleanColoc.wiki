@@ -13,7 +13,7 @@
 Deux comptes sont prévus, membres d'une même colocation de démo (un admin + un membre), pour que pouvoir tester les fonctionnalités collaboratives sans setup.
  
 Compte admin  : test@test.com <details><summary>Mot de passe</summary>test1234</details>   
-Compte membre : 
+Compte membre : test2@test.com <details><summary>Mot de passe</summary>test1234</details>   
  
 ### Tester en 5 minutes
  
