@@ -6,7 +6,7 @@
 ## Tester l'application
  
 - **URL de prod** : https://cleancoloc.ddns.net
-- **Documentation API (Swagger)** : https://cleancoloc.ddns.net/api-docs
+- **Documentation API (Swagger)** : https://cleancoloc.ddns.net/api/api-docs
 
 ### Comptes de démo
  
