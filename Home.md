@@ -7,9 +7,10 @@
  
 - **URL de prod** : https://cleancoloc.ddns.net
 - **Documentation API (Swagger)** : https://cleancoloc.ddns.net/api-docs
+
 ### Comptes de démo
  
-À demander à l'équipe avant la soutenance. Trois comptes sont prévus, tous membres d'une même colocation de démo (un admin + deux membres), pour que tu puisses tester les fonctionnalités collaboratives sans setup.
+Trois comptes sont prévus, tous membres d'une même colocation de démo (un admin + un membre), pour que pouvoir tester les fonctionnalités collaboratives sans setup.
  
 ```
 Compte admin application : 
@@ -21,9 +22,9 @@ Compte membre simple  :
  
 Pour découvrir l'app rapidement, voilà trois actions qui montrent l'essentiel :
  
-1. **Connecte-toi avec le compte admin**, va sur `/colocation/[id]/tasks`, crée une tâche récurrente (genre "Aspirateur", hebdomadaire). Tu verras l'assignation automatique se faire au prochain tick du scheduler (chaque nuit à 23h). En attendant, tu peux forcer une régénération via le bouton dédié.
-2. **Va dans les dépenses** (`/colocation/[id]/expenses`), ajoute une dépense partagée (par exemple "Courses, 60€, alimentation"). Elle se split automatiquement à parts égales entre tous les membres. Reconnecte-toi avec un autre compte pour voir ta part.
-3. **Va sur `/colocation/[id]/expenses`** dans la section soldes, tu verras les transactions à effectuer pour que tout le monde soit à zéro (calculées via algorithme glouton de simplification des dettes, voir page Fonctionnalités livrées section 5).
+1. **Se connecter avec le compte admin**, aller sur `/colocation/[id]/tasks`, créer une tâche récurrente (genre "Aspirateur", hebdomadaire). L'assignation automatique se faire au prochain tick du scheduler (chaque nuit à 23h). En attendant, il est possible de forcer une régénération via le bouton dédié.
+2. **Aller dans les dépenses** (`/colocation/[id]/expenses`), ajoute une dépense partagée (par exemple "Courses, 60€, alimentation"). Elle se split automatiquement à parts égales entre tous les membres. Se reconnecter avec un autre compte pour voir que la vue change ("MOI" pour la part de l'utilisateur connecté).
+3. **Aller sur `/colocation/[id]/expenses`** dans la section soldes, on voit les transactions à effectuer pour que tout le monde soit à zéro (calculées via algorithme glouton de simplification des dettes, voir page Fonctionnalités livrées section 5).
 ---
  
 ## Documentation du projet
@@ -61,7 +62,6 @@ Le détail des choix techniques et des justifications est dans la page Architect
 - **Hippolyte** : backend (tâches, rotation, dépenses, admin, tests)
 - **Gaspard** : authentification, PWA, responsive, infrastructure VPS et CI/CD
 - **Maelys** : flows colocation (création, gestion membres, quitter)
-Le découpage US par membre est dans la page Rapport d'avancement section 3.
  
 ---
  
